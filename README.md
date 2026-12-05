@@ -22,7 +22,7 @@ Python, SQL and n8n. Co-founder of [the5vs](https://the5vs-site.vercel.app).
 
 The demos use synthetic data and each README says so. Nothing here is client work.
 
-**Two repos for the clinic assistant, on purpose.** [clinic-whatsapp-assistant](https://github.com/mohamed-oda245/clinic-whatsapp-assistant) is the main project. [the5vs-clinic-whatsapp-demo](https://github.com/mohamed-oda245/the5vs-clinic-whatsapp-demo) is the copy branded as the5vs: the code behind the live demo link above and the repo linked from the r/AI_Agents post. It is a smaller snapshot of the same idea, not a separate product.
+**Two repos for the clinic assistant, on purpose.** [clinic-whatsapp-assistant](https://github.com/mohamed-oda245/clinic-whatsapp-assistant) is the main project. [the5vs-clinic-whatsapp-demo](https://github.com/mohamed-oda245/the5vs-clinic-whatsapp-demo) is the copy branded as the5vs: the code behind the live demo link above, published as its own public repo. It is a smaller snapshot of the same idea, not a separate product.
 
 Final-year Business Analytics student in Cairo.
 
