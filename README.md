@@ -1,26 +1,29 @@
 **I build WhatsApp assistants, report automation and data pipelines for small businesses, mainly clinics and online marketing teams.**
+
 Python, SQL and n8n. Final-year Business Analytics student in Cairo, co-founder of [the5vs](https://the5vs.vercel.app).
 
-**Try the live demo:** [clinic WhatsApp assistant, Arabic and English](https://the5vs-demo-bot.vercel.app/demo) (simulated chat, fictional clinic).
+![Clinic assistant answering a price question in Arabic, with the lead panel showing what it detected](https://raw.githubusercontent.com/mohamed-oda245/clinic-whatsapp-assistant/main/docs/demo-booking.png)
+
+**Try it:** [clinic WhatsApp assistant, Arabic and English](https://the5vs-demo-bot.vercel.app/demo). Simulated chat, fictional clinic, no real WhatsApp number.
 
 ## What is here
 
 | Project | What it shows |
 |---|---|
-| [clinic-whatsapp-assistant](https://github.com/mohamed-oda245/clinic-whatsapp-assistant) | Bilingual Arabic/English assistant that answers prices and hours, books appointments and hands medical questions to a human. 154 automated test scenarios. Node.js. |
+| [clinic-whatsapp-assistant](https://github.com/mohamed-oda245/clinic-whatsapp-assistant) | Bilingual Arabic/English assistant: prices, hours, booking, complaints, reschedule, medical handoff. 75 conversation and 79 HTTP test scenarios, all passing locally. Node.js, no runtime dependencies, MIT. |
+| [clinic-rag-pipeline](https://github.com/mohamed-oda245/clinic-rag-pipeline) | Retrieval over clinic questions: BM25, TF-IDF and hybrid, extractive answers with citations, refusal when retrieval is weak. 13 tests, plain Python. The README shows where refusal still fails. |
+| [arabizi-intent-classifier](https://github.com/mohamed-oda245/arabizi-intent-classifier) | Intent classifier for Egyptian Arabic, Franco-Arabic and English, written from scratch. 144 training messages, 54 held out: softmax regression reaches 0.96 accuracy against 0.67 for keyword rules. |
 | [ad-performance-reporting-pipeline](https://github.com/mohamed-oda245/ad-performance-reporting-pipeline) | Ad data to validated tables, SQL KPIs (CTR, CPA, ROAS), anomaly flags and an HTML dashboard. Python, pandas, DuckDB. Synthetic data. |
 | [n8n-automation-workflows](https://github.com/mohamed-oda245/n8n-automation-workflows) | Importable n8n workflows: lead scoring, bilingual appointment reminders, daily ad digest. Sample data. |
 | [rag-retrieval-baseline](https://github.com/mohamed-oda245/rag-retrieval-baseline) | BM25 retrieval and an evaluation harness (recall@k, MRR) for RAG experiments. Toy synthetic data. |
 
-Demos and samples are labeled as synthetic in each README. Nothing here is client work.
+The demos use synthetic data and each README says so. Nothing here is client work.
+
+**Two repos for the clinic assistant, on purpose.** [clinic-whatsapp-assistant](https://github.com/mohamed-oda245/clinic-whatsapp-assistant) is the main project. [the5vs-clinic-whatsapp-demo](https://github.com/mohamed-oda245/the5vs-clinic-whatsapp-demo) is the copy branded as the5vs: the code behind the live demo link above and the repo linked from the r/AI_Agents post. It is a smaller snapshot of the same idea, not a separate product.
 
 ## Tools I use
 
 Python (pandas, DuckDB, matplotlib, pytest) · SQL · JavaScript/Node.js · n8n · REST APIs · LLM APIs (free tiers) · Git and GitHub Actions
-
-## Currently
-
-Working through machine learning and retrieval-augmented generation projects, and entering data and AI competitions to learn from real benchmarks.
 
 ## Contact
 
