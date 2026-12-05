@@ -1,4 +1,4 @@
-**I build AI assistants, automations and data pipelines for small businesses.**
+**I build AI assistants, automations and data pipelines for businesses.**
 
 Python, SQL and n8n. Co-founder of [the5vs](https://the5vs-site.vercel.app).
 
@@ -16,6 +16,9 @@ Python, SQL and n8n. Co-founder of [the5vs](https://the5vs-site.vercel.app).
 | [ad-performance-reporting-pipeline](https://github.com/mohamed-oda245/ad-performance-reporting-pipeline) | Ad data to validated tables, SQL KPIs (CTR, CPA, ROAS), anomaly flags and an HTML dashboard. Python, pandas, DuckDB. Synthetic data. |
 | [n8n-automation-workflows](https://github.com/mohamed-oda245/n8n-automation-workflows) | Importable n8n workflows: lead scoring, bilingual appointment reminders, daily ad digest. Sample data. |
 | [rag-retrieval-baseline](https://github.com/mohamed-oda245/rag-retrieval-baseline) | BM25 retrieval and an evaluation harness (recall@k, MRR) for RAG experiments. Toy synthetic data. |
+| [the5vs-lane-demos](https://github.com/mohamed-oda245/the5vs-lane-demos) | Three WhatsApp assistants on one engine, for the trades the5vs sells into: a restaurant that holds a real table inventory and offers the nearest free slot, a real-estate office that qualifies and books a viewing, a gym that books a trial. Bilingual, invented businesses. |
+| [lane-intent](https://github.com/mohamed-oda245/lane-intent) | Intent classifier behind the lane assistants: one message in, one of 20 intents out with the three likeliest labels. NumPy only, no API key, no model download. 67 checks; 0.813 accuracy against 0.585 for keyword rules on the same intents. |
+| [realestate-reco](https://github.com/mohamed-oda245/realestate-reco) | Two-tower recommender for the real-estate lane: criteria in, ranked matches out with a reason each, and a refusal when nothing fits. 240 invented listings, 3,200 parameters, 38 checks. |
 
 The demos use synthetic data and each README says so. Nothing here is client work.
 
