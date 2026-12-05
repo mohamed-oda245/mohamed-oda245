@@ -2,7 +2,7 @@
 
 Python, SQL and n8n. Final-year Business Analytics student in Cairo, co-founder of [the5vs](https://the5vs-site.vercel.app).
 
-![Clinic assistant answering a price question in Arabic, with the lead panel showing what it detected](https://raw.githubusercontent.com/mohamed-oda245/clinic-whatsapp-assistant/main/docs/demo-booking.png)
+![Clinic assistant answering a price question in Arabic, with the lead panel showing what it detected](https://raw.githubusercontent.com/mohamed-oda245/mohamed-oda245/main/docs/demo-neutral.png)
 
 **Try it:** [clinic WhatsApp assistant, Arabic and English](https://the5vs-demo-bot.vercel.app/demo). Simulated chat, fictional clinic, no real WhatsApp number.
 
