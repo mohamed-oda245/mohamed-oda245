@@ -1,6 +1,6 @@
 **I build WhatsApp assistants, report automation and data pipelines for small businesses, mainly clinics and online marketing teams.**
 
-Python, SQL and n8n. Final-year Business Analytics student in Cairo, co-founder of [the5vs](https://the5vs.vercel.app).
+Python, SQL and n8n. Final-year Business Analytics student in Cairo, co-founder of [the5vs](https://the5vs-site.vercel.app).
 
 ![Clinic assistant answering a price question in Arabic, with the lead panel showing what it detected](https://raw.githubusercontent.com/mohamed-oda245/clinic-whatsapp-assistant/main/docs/demo-booking.png)
 
@@ -27,4 +27,4 @@ Python (pandas, DuckDB, matplotlib, pytest) · SQL · JavaScript/Node.js · n8n 
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/mohamed-essam-ouda) · [the5vs](https://the5vs.vercel.app)
+[LinkedIn](https://www.linkedin.com/in/mohamed-essam-ouda) · [the5vs](https://the5vs-site.vercel.app)
