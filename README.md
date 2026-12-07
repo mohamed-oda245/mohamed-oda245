@@ -4,7 +4,13 @@ Python, SQL and n8n. Co-founder of [the5vs](https://the5vs-site.vercel.app).
 
 ![Clinic assistant answering a price question in Arabic, with the lead panel showing what it detected](https://raw.githubusercontent.com/mohamed-oda245/mohamed-oda245/main/docs/demo-neutral.png)
 
-**Try it:** [clinic WhatsApp assistant, Arabic and English](https://the5vs-demo-bot.vercel.app/demo). Simulated chat, fictional clinic, no real WhatsApp number.
+**Try it**
+
+| Demo | What it is |
+|---|---|
+| [Clinic WhatsApp assistant, Arabic and English](https://the5vs-demo-bot.vercel.app/demo) | Simulated chat, fictional clinic, no real WhatsApp number |
+| [Arabic voice receptionist](https://voice-receptionist-the5vs.vercel.app) | Talk to it on a phone: prices, hours, booking, transcript and cost per call |
+| [Baton, Jira shift handover](https://devpost.com/software/baton-1yuefs) | 2-minute demo video of the Forge app built for Codegeist 2026 |
 
 ## What is here
 
@@ -24,7 +30,7 @@ The demos use synthetic data and each README says so. Nothing here is client wor
 
 **Two repos for the clinic assistant, on purpose.** [clinic-whatsapp-assistant](https://github.com/mohamed-oda245/clinic-whatsapp-assistant) is the main project. [the5vs-clinic-whatsapp-demo](https://github.com/mohamed-oda245/the5vs-clinic-whatsapp-demo) is the copy branded as the5vs: the code behind the live demo link above, published as its own public repo. It is a smaller snapshot of the same idea, not a separate product.
 
-Final-year Business Analytics student in Cairo.
+I build these for clinics and small businesses in Egypt and the Gulf, mostly on WhatsApp and by phone.
 
 ## Tools I use
 
