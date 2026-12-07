@@ -16,7 +16,8 @@ Python, SQL and n8n. Co-founder of [the5vs](https://the5vs-site.vercel.app).
 
 | Project | What it shows |
 |---|---|
-| [clinic-whatsapp-assistant](https://github.com/mohamed-oda245/clinic-whatsapp-assistant) | Bilingual Arabic/English assistant: prices, hours, booking, complaints, reschedule, medical handoff. 75 conversation and 79 HTTP test scenarios, all passing locally. Node.js, no runtime dependencies, MIT. |
+| [the5vs-clinic-whatsapp-demo](https://github.com/mohamed-oda245/the5vs-clinic-whatsapp-demo) | The clinic assistant behind the live demo: Egyptian Arabic, Franco-Arabic and English. Prices, hours, booking, medical handoff. This is the current code and the one the Try it link above runs. |
+| [clinic-whatsapp-assistant](https://github.com/mohamed-oda245/clinic-whatsapp-assistant) | The earlier, larger version of the same assistant, with 75 conversation and 79 HTTP test scenarios. Superseded by the demo repo above after the age and medical routing fixes; its README says so at the top. |
 | [clinic-rag-pipeline](https://github.com/mohamed-oda245/clinic-rag-pipeline) | Retrieval over clinic questions: BM25, TF-IDF and hybrid, extractive answers with citations, refusal when retrieval is weak. 13 tests, plain Python. The README shows where refusal still fails. |
 | [arabizi-intent-classifier](https://github.com/mohamed-oda245/arabizi-intent-classifier) | Intent classifier for Egyptian Arabic, Franco-Arabic and English, written from scratch. 144 training messages, 54 held out: softmax regression reaches 0.96 accuracy against 0.67 for keyword rules. |
 | [ad-performance-reporting-pipeline](https://github.com/mohamed-oda245/ad-performance-reporting-pipeline) | Ad data to validated tables, SQL KPIs (CTR, CPA, ROAS), anomaly flags and an HTML dashboard. Python, pandas, DuckDB. Synthetic data. |
@@ -28,7 +29,7 @@ Python, SQL and n8n. Co-founder of [the5vs](https://the5vs-site.vercel.app).
 
 The demos use synthetic data and each README says so. Nothing here is client work.
 
-**Two repos for the clinic assistant, on purpose.** [clinic-whatsapp-assistant](https://github.com/mohamed-oda245/clinic-whatsapp-assistant) is the main project. [the5vs-clinic-whatsapp-demo](https://github.com/mohamed-oda245/the5vs-clinic-whatsapp-demo) is the copy branded as the5vs: the code behind the live demo link above, published as its own public repo. It is a smaller snapshot of the same idea, not a separate product.
+**One clinic assistant, in order.** [the5vs-clinic-whatsapp-demo](https://github.com/mohamed-oda245/the5vs-clinic-whatsapp-demo) is the current code behind the live demo. [clinic-whatsapp-assistant](https://github.com/mohamed-oda245/clinic-whatsapp-assistant) is the earlier, bigger version it replaced: run it and a braces question still comes back with a price, which is why it is no longer the demo.
 
 I build these for clinics and small businesses in Egypt and the Gulf, mostly on WhatsApp and by phone.
 
