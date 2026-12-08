@@ -1,6 +1,6 @@
 **I build AI assistants, automations and data pipelines for businesses.**
 
-Python, SQL and n8n. Co-founder of [the5vs](https://the5vs-site.vercel.app).
+Python, SQL and n8n. Co-founder of [the5vs](https://the5vs-site.vercel.app). Live clinic demo: [the5vs Clinic Assistant](https://the5vs-demo-bot.vercel.app/demo).
 
 ![Clinic assistant answering a price question in Arabic, with the lead panel showing what it detected](https://raw.githubusercontent.com/mohamed-oda245/mohamed-oda245/main/docs/demo-neutral.png)
 
@@ -31,4 +31,4 @@ Python (pandas, DuckDB, matplotlib, pytest) · SQL · JavaScript/Node.js · n8n 
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/mohamed-essam-ouda) · [the5vs](https://the5vs-site.vercel.app)
+[LinkedIn](https://www.linkedin.com/in/mohamed-essam-ouda) · [the5vs](https://the5vs-site.vercel.app) · [clinic demo](https://the5vs-demo-bot.vercel.app/demo)
