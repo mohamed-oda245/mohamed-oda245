@@ -22,6 +22,7 @@ Python, SQL and n8n. Co-founder of [the5vs](https://the5vs.vercel.app). Live cli
 | [ad-performance-reporting-pipeline](https://github.com/mohamed-oda245/ad-performance-reporting-pipeline) | Ad data to validated tables, SQL KPIs (CTR, CPA, ROAS), anomaly flags and an HTML dashboard. Python, pandas, DuckDB. Synthetic data. |
 | [n8n-automation-workflows](https://github.com/mohamed-oda245/n8n-automation-workflows) | Importable n8n workflows: lead scoring, bilingual appointment reminders, daily ad digest. Sample data, 11 checks. |
 | [rag-retrieval-baseline](https://github.com/mohamed-oda245/rag-retrieval-baseline) | BM25 retrieval and an evaluation harness (recall@k, MRR) for RAG experiments. Toy synthetic data. |
+| [sheet-to-dashboard](https://github.com/mohamed-oda245/sheet-to-dashboard) | Messy CSV in, cleaned file and dashboard out, with every change it made logged. [Live demo](https://mohamed-oda245.github.io/sheet-to-dashboard/) |
 
 The demos use synthetic data and each README says so. Nothing here is client work.
 
