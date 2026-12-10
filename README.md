@@ -10,6 +10,7 @@ Python, SQL and n8n. Co-founder of [the5vs](mailto:the5vs@outlook.com). Live cli
 
 | Project | What it shows |
 |---|---|
+| [crop-plan-optimiser](https://github.com/mohamed-oda245/crop-plan-optimiser) | A linear program that plans 50 feddans across five crops under budget, water and rotation limits, with a price on risk. 13 tests, illustrative data, and a README that shows what the risk weight costs in profit. |
 | [clinic-voice-receptionist](https://github.com/mohamed-oda245/clinic-voice-receptionist) | A clinic phone line that answers itself: real speech in and out in the browser, a scripted booking engine with guardrails, and a per-call cost card. Live demo, no key. |
 | [the5vs-lane-demos](https://github.com/mohamed-oda245/the5vs-lane-demos) | Four assistants on one engine: a café that holds real table inventory, an estate agency that qualifies and books a viewing, a gym that books a trial, a salon that books a named stylist. |
 | [baton](https://github.com/mohamed-oda245/baton) | Shift handover briefs for Jira: what needs action, what is waiting, what is at risk, what changed. Forge app, English and Arabic, 20 unit tests. [2-minute demo](https://devpost.com/software/baton-1yuefs). |
