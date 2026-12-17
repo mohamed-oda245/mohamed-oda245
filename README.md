@@ -1,38 +1,28 @@
-**I build AI assistants, automations and data pipelines for businesses.**
+# Mohamed Ouda
 
-Python, SQL and n8n. Co-founder of [the5vs](mailto:the5vs@outlook.com). Live clinic demo: [the5vs Clinic Assistant](https://the5vs-demo-bot.vercel.app/demo).
+AI/ML engineer and data analyst. Final-year Business Analytics student in Cairo, graduating 2027.
 
-![Clinic assistant answering a price question in Arabic, with the lead panel showing what it detected](https://raw.githubusercontent.com/mohamed-oda245/mohamed-oda245/main/docs/demo-neutral.png)
+I write the thing, test it, and publish what it does not do. Three repos to open first, each with a number in its README you can check yourself:
 
-**Try it now:** [a voice receptionist that answers in the browser](https://voice-receptionist-the5vs.vercel.app) and [four WhatsApp-style assistants for a café, an estate agency, a gym and a salon](https://the5vs-lane-demos.vercel.app/). Both open with no signup and no key.
+| Open this | What it is | What the README shows |
+|---|---|---|
+| [arabizi-intent-classifier](https://github.com/mohamed-oda245/arabizi-intent-classifier) | An intent classifier for Egyptian Arabic, Franco-Arabic and English, written from scratch in plain Python with no dependencies | 0.963 accuracy on 54 held-out messages against 0.667 for keyword rules, plus the intents it still gets wrong |
+| [clinic-rag-pipeline](https://github.com/mohamed-oda245/clinic-rag-pipeline) | Answers a question from a clinic's own documents, copies the sentence it used, and refuses when the documents do not cover it | recall@3 0.964 over 28 questions; 13 of 14 answers carry the gold phrase; refusal is the weakest stage and the README says where it fails |
+| [ad-performance-reporting-pipeline](https://github.com/mohamed-oda245/ad-performance-reporting-pipeline) | Ad exports in, validated tables and SQL KPIs out, and one HTML report that names the days that broke | CTR, CPA and ROAS from summed totals rather than averaged ratios; 6 tests; 3 of 3 injected faults found; synthetic data |
 
-## What is here
+Then, depending on the role:
 
-| Project | What it shows |
-|---|---|
-| [crop-plan-optimiser](https://github.com/mohamed-oda245/crop-plan-optimiser) | A linear program that plans 50 feddans across five crops under budget, water and rotation limits, with a price on risk. 13 tests, illustrative data, and a README that shows what the risk weight costs in profit. |
-| [clinic-voice-receptionist](https://github.com/mohamed-oda245/clinic-voice-receptionist) | A clinic phone line that answers itself: real speech in and out in the browser, a scripted booking engine with guardrails, and a per-call cost card. Live demo, no key. |
-| [the5vs-lane-demos](https://github.com/mohamed-oda245/the5vs-lane-demos) | Four assistants on one engine: a café that holds real table inventory, an estate agency that qualifies and books a viewing, a gym that books a trial, a salon that books a named stylist. |
-| [shiftrelay](https://github.com/mohamed-oda245/shiftrelay) | Open Agentic Web entry: a shift handover agent another website can call. The visitor approves one read-only request, the caller renders the four-group brief, and the label above the chat says whether the site's model or the page's own rules wrote the answer. [Live](https://mohamed-oda245.github.io/shiftrelay/) |
-| [baton](https://github.com/mohamed-oda245/baton) | Shift handover briefs for Jira: what needs action, what is waiting, what is at risk, what changed. Forge app, English and Arabic, 20 unit tests. [2-minute demo](https://devpost.com/software/baton-1yuefs). |
-| [the5vs-clinic-desk-demo](https://github.com/mohamed-oda245/the5vs-clinic-desk-demo) | The clinic WhatsApp assistant with a reception screen beside it: a booking made in the chat lands on the front desk, and the confirmation comes back in the same thread. Arabic and English, no server. [Live](https://mohamed-oda245.github.io/the5vs-clinic-desk-demo/) |
-| [clinic-whatsapp-assistant](https://github.com/mohamed-oda245/clinic-whatsapp-assistant) | Bilingual Arabic and English assistant: prices, hours, booking, complaints, reschedule, medical handoff. 75 conversation and 79 HTTP test scenarios, all passing locally. Node.js, no runtime dependencies, MIT. |
-| [lane-intent](https://github.com/mohamed-oda245/lane-intent) | Intent classifier behind the lane assistants: one message in, one of 20 intents out with the three likeliest labels. NumPy only, no API key, no model download. 67 checks; 0.813 accuracy against 0.585 for keyword rules on 193 held-out sentences. |
-| [realestate-reco](https://github.com/mohamed-oda245/realestate-reco) | Two-tower recommender for the estate lane: ranked matches with a reason each, and a refusal when nothing fits. 240 invented listings, 3,200 parameters, 38 checks. |
-| [clinic-rag-pipeline](https://github.com/mohamed-oda245/clinic-rag-pipeline) | Retrieval over clinic questions: BM25, TF-IDF and hybrid, extractive answers with citations, refusal when retrieval is weak. 13 tests, plain Python. The README shows where refusal still fails. |
-| [arabizi-intent-classifier](https://github.com/mohamed-oda245/arabizi-intent-classifier) | Intent classifier for Egyptian Arabic, Franco-Arabic and English, written from scratch. 144 training messages, 54 held out: softmax regression reaches 0.96 accuracy against 0.67 for keyword rules. |
-| [ad-performance-reporting-pipeline](https://github.com/mohamed-oda245/ad-performance-reporting-pipeline) | Ad data to validated tables, SQL KPIs (CTR, CPA, ROAS), anomaly flags and an HTML dashboard. Python, pandas, DuckDB. Synthetic data. |
-| [review-request-feedback-router](https://github.com/mohamed-oda245/review-request-feedback-router) | n8n flow: a rating request after each visit, one review link for everyone, and staff alerted to low ratings. Logic tested in Node, browser demo computed from nine sample visits. [Live demo](https://mohamed-oda245.github.io/review-request-feedback-router/demo/) |
-| [n8n-automation-workflows](https://github.com/mohamed-oda245/n8n-automation-workflows) | Importable n8n workflows: lead scoring, bilingual appointment reminders, daily ad digest. Sample data, 11 checks. |
-| [rag-retrieval-baseline](https://github.com/mohamed-oda245/rag-retrieval-baseline) | BM25 retrieval and an evaluation harness (recall@k, MRR) for RAG experiments. Toy synthetic data. |
-| [sheet-to-dashboard](https://github.com/mohamed-oda245/sheet-to-dashboard) | Messy CSV in, cleaned file and dashboard out, with every change it made logged. [Live demo](https://mohamed-oda245.github.io/sheet-to-dashboard/) |
+- [crop-plan-optimiser](https://github.com/mohamed-oda245/crop-plan-optimiser) - a linear program that plans 50 feddans across five crops under land, water and rotation limits, with a price on risk. 13 checks, and the README shows what caution costs in profit.
+- [baton](https://github.com/mohamed-oda245/baton) - shift handover briefs for Jira: what needs action, what is waiting, what is at risk, what changed. Forge app, English and Arabic, 27 unit tests. [2-minute demo](https://devpost.com/software/baton-1yuefs).
+- [clinic-voice-receptionist](https://github.com/mohamed-oda245/clinic-voice-receptionist) - Arabic speech in and out of the browser, a scripted booking engine with guardrails, and a per-call cost card. [Live](https://voice-receptionist-the5vs.vercel.app), no key.
+- [sheet-to-dashboard](https://github.com/mohamed-oda245/sheet-to-dashboard) - a messy CSV in, a cleaned file and a dashboard out, with every change it made logged. [Live](https://mohamed-oda245.github.io/sheet-to-dashboard/).
 
-The demos use synthetic data and each README says so. Nothing here is client work.
+**How I work.** Every repo runs its own tests and states its limits: the sample size, the synthetic data, the stage that fails. The demos are demos and the pages say so. Nothing here is client work.
 
-## Tools I use
+**Dates.** The public work on this account was built between 4 and 17 December 2026, and the commit history says the same. Before that, my work was coursework and client builds that are not public.
 
-Python (pandas, DuckDB, matplotlib, pytest) · SQL · JavaScript/Node.js · n8n · REST APIs · LLM APIs (free tiers) · Git and GitHub Actions
+I co-founded [the5vs](https://the5vs-site.vercel.app), a five-person AI and automation agency in Cairo, and I am its CEO. The clinic demos come from there.
 
-## Contact
+Python (pandas, DuckDB, pytest) · SQL · JavaScript and Node · n8n
 
-[LinkedIn](https://www.linkedin.com/in/mohamed-essam-ouda) · the5vs · [clinic demo](https://the5vs-demo-bot.vercel.app/demo)
+[LinkedIn](https://www.linkedin.com/in/mohamed-essam-ouda) · [portfolio](https://mohamed-ouda.vercel.app)
