@@ -19,7 +19,7 @@ Then, depending on the role:
 
 **How I work.** Every repo runs its own tests and states its limits: the sample size, the synthetic data, the stage that fails. The demos are demos and the pages say so. Nothing here is client work.
 
-**Dates.** The public work on this account was built between 4 and 17 December 2026, and the commit history says the same. Before that, my work was coursework and client builds that are not public.
+**Dates.** The public work on this account started on 4 December 2026 and is still being added to, and the commit history shows the dates. Before that, my work was coursework and client builds that are not public.
 
 I co-founded [the5vs](https://the5vs-site.vercel.app), a five-person AI and automation agency in Cairo, and I am its CEO. The clinic demos come from there.
 
