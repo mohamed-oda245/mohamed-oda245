@@ -15,7 +15,7 @@ Then, depending on the role:
 - [crop-plan-optimiser](https://github.com/mohamed-oda245/crop-plan-optimiser) - a linear program that plans 50 feddans across five crops under land, water and rotation limits, with a price on risk. 13 checks, and the README shows what caution costs in profit.
 - [baton](https://github.com/mohamed-oda245/baton) - shift handover briefs for Jira: what needs action, what is waiting, what is at risk, what changed. Forge app, English and Arabic, 27 unit tests. [2-minute demo](https://devpost.com/software/baton-1yuefs).
 - [clinic-voice-receptionist](https://github.com/mohamed-oda245/clinic-voice-receptionist) - Arabic speech in and out of the browser, a scripted booking engine with guardrails, and a per-call cost card. [Live](https://voice-receptionist-the5vs.vercel.app), no key.
-- [sheet-to-dashboard](https://github.com/mohamed-oda245/sheet-to-dashboard) - a messy CSV in, a cleaned file and a dashboard out, with every change it made logged. [Live](https://mohamed-oda245.github.io/sheet-to-dashboard/).
+- [sheet-to-dashboard](https://github.com/mohamed-oda245/sheet-to-dashboard) - a messy CSV in, a cleaned file and a dashboard out, with every change it made logged and counted. 17 of 18 rows kept on the built-in clinic sample, 9 dates rewritten, 8 spelling variants merged; `?selftest=1` prints the same numbers for the other two samples. [Live](https://mohamed-oda245.github.io/sheet-to-dashboard/).
 
 **How I work.** Every repo runs its own tests and states its limits: the sample size, the synthetic data, the stage that fails. The demos are demos and the pages say so. Nothing here is client work.
 
@@ -26,3 +26,4 @@ I co-founded [the5vs](https://the5vs-site.vercel.app), a five-person AI and auto
 Python (pandas, DuckDB, pytest) · SQL · JavaScript and Node · n8n
 
 [LinkedIn](https://www.linkedin.com/in/mohamed-essam-ouda) · [portfolio](https://mohamed-ouda.vercel.app)
+
