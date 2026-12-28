@@ -17,6 +17,8 @@ Then, depending on the role:
 - [clinic-voice-receptionist](https://github.com/mohamed-oda245/clinic-voice-receptionist) - Arabic speech in and out of the browser, a scripted booking engine with guardrails, and a per-call cost card. [Live](https://voice-receptionist-the5vs.vercel.app), no key.
 - [sheet-to-dashboard](https://github.com/mohamed-oda245/sheet-to-dashboard) - a messy CSV in, a cleaned file and a dashboard out, with every change it made logged and counted. 17 of 18 rows kept on the built-in clinic sample, 9 dates rewritten, 8 spelling variants merged; `?selftest=1` prints the same numbers for the other two samples. [Live](https://mohamed-oda245.github.io/sheet-to-dashboard/).
 
+**Demos.** Nine one-page builds from the last month, each answering one question with its numbers on the page: [walk-in waiting times](https://mohamed-oda245.github.io/build-demos/walk-in-waits.html), [which hours and doctors lose the most slots](https://mohamed-oda245.github.io/build-demos/no-show-hours.html), [a unit page built from the broker's own listing](https://mohamed-oda245.github.io/build-demos/brokerage-unit.html), [a call transcript turned into a booking](https://mohamed-oda245.github.io/build-demos/transcript-booking.html). All nine are in [build-demos](https://mohamed-oda245.github.io/build-demos/); the data on them is invented and the repo says so.
+
 **How I work.** Every repo runs its own tests and states its limits: the sample size, the synthetic data, the stage that fails. The demos are demos and the pages say so. Nothing here is client work.
 
 **Dates.** The public work on this account started on 4 December 2026 and is still being added to, and the commit history shows the dates. Before that, my work was coursework and client builds that are not public.
@@ -26,4 +28,3 @@ I co-founded [the5vs](https://the5vs-site.vercel.app), a five-person AI and auto
 Python (pandas, DuckDB, pytest) · SQL · JavaScript and Node · n8n
 
 [LinkedIn](https://www.linkedin.com/in/mohamed-essam-ouda) · [portfolio](https://mohamed-ouda.vercel.app)
-
